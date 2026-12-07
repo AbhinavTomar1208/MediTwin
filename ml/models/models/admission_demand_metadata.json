@@ -1,0 +1,49 @@
+{
+    "model_name": "Random Forest",
+    "features": [
+        "DayOfWeek",
+        "DayOfMonth",
+        "Month",
+        "IsWeekend",
+        "Lag1Admissions",
+        "Lag2Admissions",
+        "Lag3Admissions",
+        "Lag7Admissions",
+        "Rolling3Avg",
+        "Rolling7Avg",
+        "Lag1EmergencyCount",
+        "Lag2EmergencyCount",
+        "Lag7EmergencyCount",
+        "Rolling3EmergencyAvg",
+        "Rolling7EmergencyAvg",
+        "AppointmentCount",
+        "Lag1AppointmentCount",
+        "Rolling3AppointmentAvg",
+        "AdmissionChange1Day",
+        "AdmissionChange7Day"
+    ],
+    "target": "AdmissionCount",
+    "training_rows": 58,
+    "training_start": "2026-07-01",
+    "training_end": "2026-08-27",
+    "test_mae": 3.3757892208801277,
+    "test_rmse": 3.763548518787943,
+    "test_r2": 0.7529720392266098,
+    "all_model_results": {
+        "Linear Regression": {
+            "MAE": 3.822822103391004,
+            "RMSE": 4.881816394272879,
+            "R2": 0.5843632331804027
+        },
+        "Random Forest": {
+            "MAE": 3.3757892208801277,
+            "RMSE": 3.763548518787943,
+            "R2": 0.7529720392266098
+        },
+        "Gradient Boosting": {
+            "MAE": 3.6207127289265646,
+            "RMSE": 4.517475986094887,
+            "R2": 0.6440878778497809
+        }
+    }
+}

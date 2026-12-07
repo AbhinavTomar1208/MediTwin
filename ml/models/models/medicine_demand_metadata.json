@@ -1,0 +1,29 @@
+{
+    "model_name": "Random Forest",
+    "target": "DemandQuantity",
+    "features": [
+        "MedicineID",
+        "DayOfWeek",
+        "DayOfMonth",
+        "Month",
+        "IsWeekend",
+        "Lag1Demand",
+        "Lag2Demand",
+        "Lag3Demand",
+        "Lag7Demand",
+        "Rolling3DemandAvg",
+        "Rolling7DemandAvg",
+        "DemandChange1Day",
+        "DemandChange7Day"
+    ],
+    "medicine_count": 50,
+    "training_rows": 2900,
+    "training_start_date": "2026-07-01",
+    "training_end_date": "2026-08-27",
+    "test_mae": 0.8576196728630586,
+    "test_rmse": 1.6460370679545973,
+    "test_r2": 0.8603478598735178,
+    "average_daily_demand": 3.4855172413793105,
+    "maximum_daily_demand": 15,
+    "zero_demand_rows": 1451
+}
